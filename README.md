@@ -1,4 +1,4 @@
-# S2-Lab: Ground Equipment Debugging Station
+# BBI-Lab: Ground Equipment Debugging Station
 
 ## 1. Project Purpose
 
@@ -6,10 +6,10 @@ Replacement for a ground equipment unit equipped with pressure and weight sensor
 
 Displays data from ADC channels, received over the network from the ESZ7-SIU unit (based on a Xilinx Zynq SoC).
 
-## 2. S2-Lab
+## 2. BBI-Lab
 
 ```
-S2-Lab Ver. 2.0.1 May 29 2026 (built May 29 2026 11:28:22)
+BBI-Lab Ver. 2.0.1 May 29 2026 (built May 29 2026 11:28:22)
 
 ```
 

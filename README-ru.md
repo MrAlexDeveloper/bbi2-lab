@@ -6,7 +6,7 @@
 
 Отображение данных с АЦП каналов, получаемых по сети от блока ESZ7-SIU (SOC Xilinx Zynq)
 
-## 2. s2-lab
+## 2. BBI-Lab-lab
 
 ```
 S2-Lab Ver. 2.0.1 May 29 2026 (built May 29 2026 11:28:22)
